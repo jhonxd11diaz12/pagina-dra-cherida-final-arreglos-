@@ -1,0 +1,71 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --font-serif-display: "Italiana", "Playfair Display", Georgia, serif;
+  --font-script: "Italianno", "Great Vibes", cursive;
+  --font-sans: "Jost", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 9999px;
+  /* Palette: ddd7c9 / c69746 / a27b5a / 3f4f4f / 2c3638 */
+  --background: #ddd7c9;
+  --foreground: #2c3638;
+  --card: #ddd7c9;
+  --card-foreground: #2c3638;
+  --popover: #ddd7c9;
+  --popover-foreground: #2c3638;
+  --primary: #2c3638;
+  --primary-foreground: #ddd7c9;
+  --secondary: #a27b5a;
+  --secondary-foreground: #ddd7c9;
+  --muted: #ddd7c9;
+  --muted-foreground: #3f4f4f;
+  --accent: #c69746;
+  --accent-foreground: #2c3638;
+  --destructive: oklch(0.55 0.2 27);
+  --destructive-foreground: #ddd7c9;
+  --border: #a27b5a;
+  --input: #a27b5a;
+  --ring: #c69746;
+  --gold: #c69746;
+  --gold-soft: #a27b5a;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
